@@ -1,4 +1,4 @@
-/*
+ /*
  * Name: kai Hislop
  * Date: 11/13/26
  * Description: Controls collectible item behavior, playing a sound, spawning particles, and destroying the object when touched by the player.
@@ -34,6 +34,7 @@ public class CollectibleController : MonoBehaviour
 
             // Spawn particles (auto-destroys if Stop Action is set to Destroy)
             Instantiate(collectParticlePrefab, transform.position, Quaternion.identity);
+            //GameManager.UpdateRemaining;
 
             // Safely destroy the collectible immediately
             Destroy(gameObject);

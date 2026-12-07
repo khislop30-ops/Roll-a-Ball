@@ -22,7 +22,7 @@ public class PlayerController : MonoBehaviour
     // Start is called once
     void Start()
     {
-        force = 4.75f;
+        force = 10f;
     }
 
     // Physics update
